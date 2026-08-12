@@ -1,0 +1,6 @@
+{
+  "name": "Unbreak AI",
+  "description": "Futuristic AI Chatbot powered by Gemini created by Anand Gerelt-Od",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
